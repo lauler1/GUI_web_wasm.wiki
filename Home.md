@@ -9,7 +9,19 @@ There are two main possibilities to study, see the picture
 
 I think the Browser approach seems to be an easier starting point.
 
-How to use Broadway GTK:
+## Running on a web browser
+
+<img width="2159" alt="Drawing3 (1)" src="https://user-images.githubusercontent.com/93792331/201412462-78a0f69c-749e-4cdc-a323-947b25e37090.png">
+
+
+## How to use Broadway GTK:
 
  - [broadway-runs-gtk-browser-apps](https://blog.desdelinux.net/en/broadway-runs-gtk-browser-apps/)
  - [gtk4 broadway](https://docs.gtk.org/gtk4/broadway.html)
+
+## GTK Themes
+
+ - [OSX Arc Shadow](https://github.com/thiagolucio/OSX-Arc-Shadow)
+ - [stilo-themes](https://github.com/lassekongo83/stilo-themes)
+
+
