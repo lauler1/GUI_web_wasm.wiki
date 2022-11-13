@@ -14,7 +14,7 @@ I think the Browser approach seems to be an easier starting point.
 <img width="2159" alt="Drawing3 (1)" src="https://user-images.githubusercontent.com/93792331/201412462-78a0f69c-749e-4cdc-a323-947b25e37090.png">
 
 
-## How to use Broadway GTK:
+## Examples of how to use Broadway GTK:
 
  - [broadway-runs-gtk-browser-apps](https://blog.desdelinux.net/en/broadway-runs-gtk-browser-apps/)
  - [gtk4 broadway](https://docs.gtk.org/gtk4/broadway.html)
@@ -34,5 +34,13 @@ I think the Browser approach seems to be an easier starting point.
 - [ ] Learn how to make a minimal port of GTK
 - [ ] Create a MVC GTK example (Message Box with ok Button)
 
+# GTK docs
 
+ - [GTK official](https://www.gtk.org/)
+ - [GTK architecture](https://www.gtk.org/docs/architecture/)
+ - [GTK  repository](https://gitlab.gnome.org/GNOME/gtk/)
+ - [Cairo repository](https://gitlab.freedesktop.org/cairo/cairo)
+ - [glib repository](https://gitlab.gnome.org/GNOME/glib/)
+ - [gdk pixbuf repository](https://gitlab.gnome.org/GNOME/gdk-pixbuf/)
+ - [pango repository](https://gitlab.gnome.org/GNOME/pango/)
 
