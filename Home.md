@@ -24,4 +24,14 @@ I think the Browser approach seems to be an easier starting point.
  - [OSX Arc Shadow](https://github.com/thiagolucio/OSX-Arc-Shadow)
  - [stilo-themes](https://github.com/lassekongo83/stilo-themes)
 
+# TODO List
+
+[X] Learn C/C++ compilation with WASM (emscripten)
+[X] Learn Dynamic Link with WASM and makefiles
+[] Learn WASM Threads and Shared Memory
+[] Learn Broadway GTK to render windows in a web browser
+[] Learn how to make a minimal port of GTK
+[] Create a MVC GTK example (Message Box with ok Button)
+
+
 
