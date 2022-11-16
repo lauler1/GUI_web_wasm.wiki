@@ -52,4 +52,37 @@ CPPFLAGS="-I/opt/wasm/include"
 
 ```bash
 meson setup --prefix /opt/gtk --libdir /opt/cairo/lib/ --includedir /opt/cairo/include builddir
+cd builddir
+ninja
+sudo ninja install
 ```
+
+To use the Cairo version compiled in the section before, set `LD_LIBRARY_PATH`:
+
+```bash
+D_LIBRARY_PATH=/opt/cairo/lib:$LD_LIBRARY_PATH
+xport LD_LIBRARY_PATH
+```
+
+You can check the pahts for all libraries using `ldd App_file`, e.g.:
+
+```bash
+cd gtk/builddir/demos/widget-factory
+ldd ./gtk4-widget-factory
+```
+You will see something like:
+
+```bash
+...
+libgtk-4.so.1 => /opt/cairo/lib/libgtk-4.so.1 (0x00007fde6df11000)
+...
+libgraphene-1.0.so.0 => /opt/cairo/lib/libgraphene-1.0.so.0 (0x00007fde6d8c5000)
+...
+libcairo.so.2 => /opt/cairo/lib/libcairo.so.2 (0x00007fde6d682000)
+...
+libcairo-gobject.so.2 => /opt/cairo/lib/libcairo-gobject.so.2 (0x00007fde6d65b000)
+...
+libcairo-script-interpreter.so.2 => /opt/cairo/lib/libcairo-script-interpreter.so.2 (0x00007fde6d0d5000)
+...
+```
+
