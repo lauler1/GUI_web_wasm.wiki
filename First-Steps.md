@@ -3,7 +3,7 @@
 emsdk activation
 
 ```bash
-source ./emsdk_env.sh
+source source ../../emsdk/emsdk_env.sh
 ```
 
 ## How to compile Cairo WASM
