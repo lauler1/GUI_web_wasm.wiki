@@ -47,3 +47,9 @@ CFLAGS="-I/opt/wasm/include"
 CPPFLAGS="-I/opt/wasm/include"
 
 ```
+
+## How to compile GTK
+
+```bash
+meson setup --prefix /opt/gtk --libdir /opt/cairo/lib/ --includedir /opt/cairo/include builddir
+```
