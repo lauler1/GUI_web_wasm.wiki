@@ -51,7 +51,7 @@ CPPFLAGS="-I/opt/wasm/include"
 I first used:
 ```bash
 # /configure --prefix=/opt/cairo 
-./configure --prefix=/opt/cairo --enable-static -without-x --disable-irectfb --disable-win32 --disable-pdf --disable-ps --disable-svg --enable-script=no --enable-png --disable-interpreter --disable-xlib-xcb --disable-xcb --disable-xcb-shm 
+./configure --prefix=/opt/cairo --enable-static -without-x --disable-irectfb --disable-win32 --disable-pdf --disable-svg --enable-script=no --enable-png --disable-interpreter --disable-xlib-xcb --disable-xcb --disable-xcb-shm 
 
 make
 
@@ -60,7 +60,7 @@ sudo make install
 ```
 
 I removed ` --disable-pdf` because of a compilation error.
-I removed ` --disable-xlib --disable-xlib-xrender --enable-ft --enable-fc=no` because of the runtime link error from `gtk4-widget-factory` demo app.
+I removed ` --disable-xlib --disable-xlib-xrender  --disable-ps --enable-ft --enable-fc=no` because of the runtime link error from `gtk4-widget-factory` demo app.
 
 ## How to compile GTK
 
