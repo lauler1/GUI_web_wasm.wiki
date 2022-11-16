@@ -51,7 +51,7 @@ CPPFLAGS="-I/opt/wasm/include"
 I first used:
 ```bash
 # /configure --prefix=/opt/cairo 
-./configure --prefix=/opt/cairo --enable-static -without-x --disable-xlib --disable-xlib-xrender --disable-irectfb --disable-win32 --disable-pdf --disable-ps --disable-svg --enable-script=no --enable-png --disable-interpreter --disable-xlib-xcb --disable-xcb --disable-xcb-shm --enable-ft --enable-fc=no ax_cv_c_float_words_bigendian=no
+./configure --prefix=/opt/cairo --enable-static -without-x --disable-xlib --disable-xlib-xrender --disable-irectfb --disable-win32 --disable-pdf --disable-ps --disable-svg --enable-script=no --enable-png --disable-interpreter --disable-xlib-xcb --disable-xcb --disable-xcb-shm --enable-ft --enable-fc=no
 
 make
 
@@ -59,6 +59,7 @@ sudo make install
 
 ```
 
+I removed ` --disable-pdf` because of compilation error.
 
 ## How to compile GTK
 
