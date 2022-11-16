@@ -1,5 +1,11 @@
 # First Steps
 
+emsdk activation
+
+```bash
+source ./emsdk_env.sh
+```
+
 ## How to compile Cairo WASM
 
 
