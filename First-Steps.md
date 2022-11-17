@@ -51,7 +51,7 @@ CPPFLAGS="-I/opt/wasm/include"
 I first used:
 ```bash
 # /configure --prefix=/opt/cairo 
-./configure --prefix=/opt/cairo --enable-static -without-x --disable-irectfb --disable-win32 --disable-pdf --disable-svg --enable-png --disable-interpreter --disable-xlib-xcb --disable-xcb --disable-xcb-shm 
+./configure --prefix=/opt/cairo --enable-static -without-x --disable-irectfb --disable-win32 --disable-svg --enable-png --disable-interpreter --disable-xlib-xcb --disable-xcb --disable-xcb-shm 
 
 make
 
