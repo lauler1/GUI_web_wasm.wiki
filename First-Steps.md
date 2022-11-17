@@ -75,7 +75,7 @@ To use the Cairo version compiled in the section before, set `LD_LIBRARY_PATH`:
 
 ```bash
 D_LIBRARY_PATH=/opt/cairo/lib:$LD_LIBRARY_PATH
-xport LD_LIBRARY_PATH
+export LD_LIBRARY_PATH
 ```
 
 You can check the pahts for all libraries using `ldd App_file`, e.g.:
