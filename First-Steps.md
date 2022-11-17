@@ -85,7 +85,28 @@ Unfortunately, GTK complains if `--enable-pdf=yes --enable-ps=yes --enable-xlib-
 Repository:
 
 ```bash
+$ git remote -v
+origin  https://gitlab.gnome.org/GNOME/gdk-pixbuf.git (fetch)
+origin  https://gitlab.gnome.org/GNOME/gdk-pixbuf.git (push)
 
+$ git show                                                                          
+commit da8aa8352adff2836b1aba5f8a291e5b6e27dd1b (HEAD -> master, origin/master, origin/HEAD)
+Author: Emmanuele Bassi <ebassi@gnome.org>
+Date:   Tue Oct 25 17:54:37 2022 +0100
+
+    Post-release version bump to 2.42.11
+
+diff --git a/meson.build b/meson.build
+index 8a16c8f97..6fe47a29d 100644
+--- a/meson.build
++++ b/meson.build
+@@ -1,5 +1,5 @@
+ project('gdk-pixbuf', 'c',
+-  version: '2.42.10',
++  version: '2.42.11',
+   license: 'LGPL-2.1-or-later',
+   default_options: [
+     'buildtype=debugoptimized',
 ```
 
 To compile:
@@ -99,6 +120,21 @@ To compile:
 Repository:
 
 ```bash
+$ git remote -v                                                                  
+origin  https://gitlab.gnome.org/GNOME/glib.git (fetch)
+origin  https://gitlab.gnome.org/GNOME/glib.git (push)
+
+─$ git show                                                                     
+commit f64f88baaeaca277687e6231b3cea6d14a26996b (HEAD -> main)
+Merge: 240c99d5a 9b68c31b3
+Author: Philip Withnall <philip@tecnocode.co.uk>
+Date:   Thu Nov 10 22:26:18 2022 +0000
+
+    Merge branch 'gtask-must-have-result' into 'main'
+    
+    gtask: Warn if a GTask is finalised without returning
+    
+    See merge request GNOME/glib!385
 
 ```
 
@@ -113,6 +149,23 @@ To compile:
 Repository:
 
 ```bash
+$ git remote -v                                                                 
+origin  https://gitlab.gnome.org/GNOME/pango.git (fetch)
+origin  https://gitlab.gnome.org/GNOME/pango.git (push)
+
+$ git show                                                                     
+commit d616f88dbb6dd5360eebf8ab42884fb90583218b (HEAD -> main, origin/main, origin/HEAD)
+Merge: 34d2d850 22127fbb
+Author: Matthias Clasen <mclasen@redhat.com>
+Date:   Tue Oct 18 01:48:00 2022 +0000
+
+    Merge branch 'fix-707' into 'main'
+    
+    Windows: Fix builds using HarfBuzz as subproject
+    
+    Closes #707
+    
+    See merge request GNOME/pango!649
 
 ```
 
@@ -127,6 +180,42 @@ To compile:
 Repository:
 
 ```bash
+$ git remote -v                                                              
+origin  https://github.com/harfbuzz/harfbuzz.git (fetch)
+origin  https://github.com/harfbuzz/harfbuzz.git (push)
+
+$ git show                                                              
+commit 85e0be13575d1342645867bc1a788e13e196594f (HEAD -> main, origin/main, origin/HEAD)
+Author: Behdad Esfahbod <behdad@behdad.org>
+Date:   Sun Nov 13 17:28:09 2022 -0700
+
+    [vector/array] Add simple test for sorted size
+
+diff --git a/src/test-array.cc b/src/test-array.cc
+index 6c888138e..0acf73b61 100644
+--- a/src/test-array.cc
++++ b/src/test-array.cc
+@@ -70,6 +70,8 @@ test_reverse_invalid ()
+ int
+ main (int argc, char **argv)
+ {
++  assert (sizeof (hb_array_t<int>) == sizeof (hb_sorted_array_t<int>));
++
+   test_reverse ();
+   test_reverse_range ();
+   test_reverse_invalid ();
+diff --git a/src/test-vector.cc b/src/test-vector.cc
+index 37bec309d..0a0ce40a2 100644
+--- a/src/test-vector.cc
++++ b/src/test-vector.cc
+@@ -32,6 +32,7 @@
+ int
+ main (int argc, char **argv)
+ {
++  assert (sizeof (hb_vector_t<int>) == sizeof (hb_sorted_vector_t<int>));
+ 
+   /* Test copy constructor. */
+   {
 
 ```
 
