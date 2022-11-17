@@ -60,6 +60,7 @@ sudo make install
 ```
 
 I removed ` --disable-pdf` because of a compilation error.
+
 I removed ` --disable-xlib --disable-xlib-xrender --enable-script=no --disable-ps --enable-ft --enable-fc=no` because of the runtime link error from `gtk4-widget-factory` demo app.
 
 ## How to compile GTK
