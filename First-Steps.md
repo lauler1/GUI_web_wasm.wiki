@@ -105,7 +105,13 @@ Date:   Wed Nov 16 18:41:07 2022 +0000
 To compile:
 
 ```bash
+meson setup  --prefix=/opt/glib builddir
 
+cd builddir
+
+ninja
+
+sudo ninja install
 ```
 
 ## How to compile gdk-pixbuf
@@ -257,10 +263,10 @@ ninja
 sudo ninja install
 ```
 
-To use the Cairo version compiled in the section before, set `LD_LIBRARY_PATH`:
+To use the Cairo and GLib versions compiled in the section before, set `LD_LIBRARY_PATH`:
 
 ```bash
-D_LIBRARY_PATH=/opt/cairo/lib:$LD_LIBRARY_PATH
+D_LIBRARY_PATH=/opt/cairo/lib:/opt/glib/lib:$LD_LIBRARY_PATH
 export LD_LIBRARY_PATH
 ```
 
