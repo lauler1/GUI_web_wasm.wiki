@@ -82,19 +82,59 @@ Unfortunately, GTK complains if `--enable-pdf=yes --enable-ps=yes --enable-xlib-
 
 ## How to compile gdk-pixbuf
 
-TBD
+Repository:
+
+```bash
+
+```
+
+To compile:
+
+```bash
+
+```
 
 ## How to compile Glib
 
-TBD
+Repository:
+
+```bash
+
+```
+
+To compile:
+
+```bash
+
+```
 
 ## How to compile Pango
 
-TBD
+Repository:
+
+```bash
+
+```
+
+To compile:
+
+```bash
+
+```
 
 ## How to compile harfbuzz
 
-TBD
+Repository:
+
+```bash
+
+```
+
+To compile:
+
+```bash
+
+```
 
 
 ## How to compile GTK
@@ -119,6 +159,8 @@ Date:   Fri Nov 11 10:29:00 2022 +0000
     See merge request GNOME/gtk!5189
 
 ```
+
+To compile:
 
 ```bash
 meson setup --prefix /opt/gtk --libdir /opt/cairo/lib/ --includedir /opt/cairo/include builddir
