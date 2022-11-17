@@ -80,6 +80,34 @@ sudo make install
 
 Unfortunately, GTK complains if `--enable-pdf=yes --enable-ps=yes --enable-xlib-xrender=yes` are not set.
 
+## How to compile Glib
+
+Repository:
+
+```bash
+$ git remote -v                                                                  
+origin  https://github.com/GNOME/glib (fetch)
+origin  https://github.com/GNOME/glib (push)
+
+$ git show                                                                          
+commit c1a4aca7433907555beb814210c5034b6bd3ce82 (HEAD -> main, origin/main, origin/HEAD)
+Merge: 66bb4ab8cc 20266f6089
+Author: Simon McVittie <simon.mcvittie@collabora.co.uk>
+Date:   Wed Nov 16 18:41:07 2022 +0000
+
+    Merge branch 'coverity-build' into 'main'
+    
+    gmodule: Fix redeclaration of symbol
+    
+    See merge request GNOME/glib!3075
+```
+
+To compile:
+
+```bash
+
+```
+
 ## How to compile gdk-pixbuf
 
 Repository:
@@ -107,34 +135,6 @@ index 8a16c8f97..6fe47a29d 100644
    license: 'LGPL-2.1-or-later',
    default_options: [
      'buildtype=debugoptimized',
-```
-
-To compile:
-
-```bash
-
-```
-
-## How to compile Glib
-
-Repository:
-
-```bash
-$ git remote -v                                                                  
-origin  https://github.com/GNOME/glib (fetch)
-origin  https://github.com/GNOME/glib (push)
-
-$ git show                                                                          
-commit c1a4aca7433907555beb814210c5034b6bd3ce82 (HEAD -> main, origin/main, origin/HEAD)
-Merge: 66bb4ab8cc 20266f6089
-Author: Simon McVittie <simon.mcvittie@collabora.co.uk>
-Date:   Wed Nov 16 18:41:07 2022 +0000
-
-    Merge branch 'coverity-build' into 'main'
-    
-    gmodule: Fix redeclaration of symbol
-    
-    See merge request GNOME/glib!3075
 ```
 
 To compile:
