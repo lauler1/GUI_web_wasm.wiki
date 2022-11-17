@@ -8,7 +8,25 @@ source ../../emsdk/emsdk_env.sh
 
 ## How to compile Cairo WASM
 
+Repository:
+````
+$ git remote -v
+origin  https://github.com/freedesktop/cairo.git (fetch)
+origin  https://github.com/freedesktop/cairo.git (push)
 
+$ git show
+commit 8f1190dc825ad9ca805c39025dcbcb9aed8b496d (HEAD -> master, origin/master, origin/HEAD)
+Merge: 0a111ad1f 392b2b02f
+Author: Uli Schlachter <psychon@znc.in>
+Date:   Fri Oct 28 13:06:36 2022 +0000
+
+    Merge branch 'remove-explicit-dependency-on-libssp' into 'master'
+    
+    Remove explicit dependency on libssp
+    
+    See merge request cairo/cairo!360
+
+```
 From [this forum](https://gitlab.freedesktop.org/cairo/cairo/-/issues/527) I got:
 
 ```bash
@@ -50,17 +68,32 @@ CPPFLAGS="-I/opt/wasm/include"
 I used the previous configuration as a starting point to my own configuration. I first used:
 
 ```bash
-# /configure --prefix=/opt/cairo 
-./configure --prefix=/opt/cairo --enable-static -without-x --disable-irectfb --disable-win32 --disable-svg --enable-png --disable-interpreter --disable-xlib-xcb --disable-xcb --disable-xcb-shm
+./configure --prefix=/opt/cairo --enable-static -without-x --disable-irectfb --disable-win32 --disable-svg  --enable-png --disable-interpreter --disable-xlib-xcb --disable-xcb --disable-xcb-shm --enable-pdf=yes --enable-ps=yes --enable-xlib-xrender=yes
 
-./configure --prefix=/opt/cairo --enable-static -without-x --disable-irectfb --disable-win32 --disable-svg  --enable-png --disable-interpreter --disable-xlib-xcb --disable-xcb --disable-xcb-shm --enable-pdf=no --enable-ps=no --enable-xlib-xrender=no
 make
 
 sudo make install
 
 ```
 
-I neede to make a change in the file `cairo/src/Makefile.in`. Inside the section `am__objects_26` I replaced the `$(am__objects_24)` mention by `cairo-pdf-operators.lo cairo-pdf-shading.lo`. The reason is because `am__objects_24` contains also the `cairo-tag-attributes.lo` which was causing the problem and it is not needed by `am__objects_26`.
+Unfortunately, GTK complains if `--enable-pdf=yes --enable-ps=yes --enable-xlib-xrender=yes` are not set.
+
+## How to compile gdk-pixbuf
+
+TBD
+
+## How to compile Glib
+
+TBD
+
+## How to compile Pango
+
+TBD
+
+## How to compile harfbuzz
+
+TBD
+
 
 ## How to compile GTK
 
