@@ -86,8 +86,8 @@ Repository:
 
 ```bash
 $ git remote -v
-origin  https://gitlab.gnome.org/GNOME/gdk-pixbuf.git (fetch)
-origin  https://gitlab.gnome.org/GNOME/gdk-pixbuf.git (push)
+origin  https://github.com/GNOME/gdk-pixbuf.git (fetch)
+origin  https://github.com/GNOME/gdk-pixbuf.git (push)
 
 $ git show                                                                          
 commit da8aa8352adff2836b1aba5f8a291e5b6e27dd1b (HEAD -> master, origin/master, origin/HEAD)
@@ -121,21 +121,20 @@ Repository:
 
 ```bash
 $ git remote -v                                                                  
-origin  https://gitlab.gnome.org/GNOME/glib.git (fetch)
-origin  https://gitlab.gnome.org/GNOME/glib.git (push)
+origin  https://github.com/GNOME/glib (fetch)
+origin  https://github.com/GNOME/glib (push)
 
-─$ git show                                                                     
-commit f64f88baaeaca277687e6231b3cea6d14a26996b (HEAD -> main)
-Merge: 240c99d5a 9b68c31b3
-Author: Philip Withnall <philip@tecnocode.co.uk>
-Date:   Thu Nov 10 22:26:18 2022 +0000
+$ git show                                                                          
+commit c1a4aca7433907555beb814210c5034b6bd3ce82 (HEAD -> main, origin/main, origin/HEAD)
+Merge: 66bb4ab8cc 20266f6089
+Author: Simon McVittie <simon.mcvittie@collabora.co.uk>
+Date:   Wed Nov 16 18:41:07 2022 +0000
 
-    Merge branch 'gtask-must-have-result' into 'main'
+    Merge branch 'coverity-build' into 'main'
     
-    gtask: Warn if a GTask is finalised without returning
+    gmodule: Fix redeclaration of symbol
     
-    See merge request GNOME/glib!385
-
+    See merge request GNOME/glib!3075
 ```
 
 To compile:
