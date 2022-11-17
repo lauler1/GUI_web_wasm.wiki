@@ -99,6 +99,27 @@ TBD
 
 ## How to compile GTK
 
+Repository:
+
+```bash
+$ git remote -v
+origin  https://gitlab.gnome.org/GNOME/gtk.git (fetch)
+origin  https://gitlab.gnome.org/GNOME/gtk.git (push)
+
+$ git show                                                                                                                                                                                                                                
+commit 2daea9e459674b07a46a51e4188dac6f2dde769e (HEAD -> main)
+Merge: 2d48793641 e07f8ef506
+Author: Matthias Clasen <mclasen@redhat.com>
+Date:   Fri Nov 11 10:29:00 2022 +0000
+
+    Merge branch 'focus-no-parent' into 'main'
+    
+    focus: fall back to old behaviour if we didn't focus anything
+    
+    See merge request GNOME/gtk!5189
+
+```
+
 ```bash
 meson setup --prefix /opt/gtk --libdir /opt/cairo/lib/ --includedir /opt/cairo/include builddir
 cd builddir
