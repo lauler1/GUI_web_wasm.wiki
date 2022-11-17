@@ -9,7 +9,8 @@ source ../../emsdk/emsdk_env.sh
 ## How to compile Cairo WASM
 
 Repository:
-````
+
+```bash
 $ git remote -v
 origin  https://github.com/freedesktop/cairo.git (fetch)
 origin  https://github.com/freedesktop/cairo.git (push)
@@ -27,6 +28,7 @@ Date:   Fri Oct 28 13:06:36 2022 +0000
     See merge request cairo/cairo!360
 
 ```
+
 From [this forum](https://gitlab.freedesktop.org/cairo/cairo/-/issues/527) I got:
 
 ```bash
