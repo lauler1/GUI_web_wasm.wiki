@@ -15,7 +15,7 @@ From [this forum](https://gitlab.freedesktop.org/cairo/cairo/-/issues/527) I got
 emconfigure ./configure --prefix=/opt/wasm --enable-static -without-x --disable-xlib --disable-xlib-xrender --disable-directfb  --disable-win32 --disable-pdf --disable-ps --disable-svg --enable-script=no --enable-png  --disable-interpreter --disable-xlib-xcb --disable-xcb --disable-xcb-shm --enable-ft --enable-fc=no ax_cv_c_float_words_bigendian=no FREETYPE_CFLAGS='-I/opt/android/include/freetype2' FREETYPE_LIBS='-L/opt/wasm/lib -lfreetype' png_CFLAGS='-I/opt/wasm/include' png_LIBS='-L/opt/wasm/lib -lpng16' pixman_CFLAGS='-I/opt/wasm/include/pixman-1' pixman_LIBS='-L/opt/wasm/lib -lpixman-1' LDFLAGS="-L/opt/wasm/lib -lz" CFLAGS="-I/opt/wasm/include" CPPFLAGS="-I/opt/wasm/include"
 ```
 
-
+Again in a easier form:
 ```
 emconfigure ./configure
 --prefix=/opt/wasm
@@ -47,21 +47,20 @@ CFLAGS="-I/opt/wasm/include"
 CPPFLAGS="-I/opt/wasm/include"
 
 ```
+I used the previous configuration as a starting point to my own configuration. I first used:
 
-I first used:
 ```bash
 # /configure --prefix=/opt/cairo 
-./configure --prefix=/opt/cairo --enable-static -without-x --disable-irectfb --disable-win32 --disable-svg --enable-png --disable-interpreter --disable-xlib-xcb --disable-xcb --disable-xcb-shm 
+./configure --prefix=/opt/cairo --enable-static -without-x --disable-irectfb --disable-win32 --disable-svg --enable-png --disable-interpreter --disable-xlib-xcb --disable-xcb --disable-xcb-shm
 
+./configure --prefix=/opt/cairo --enable-static -without-x --disable-irectfb --disable-win32 --disable-svg  --enable-png --disable-interpreter --disable-xlib-xcb --disable-xcb --disable-xcb-shm --enable-pdf=no --enable-ps=no --enable-xlib-xrender=no
 make
 
 sudo make install
 
 ```
 
-I removed ` --disable-pdf` because of a compilation error.
-
-I removed ` --disable-xlib --disable-xlib-xrender --enable-script=no --disable-ps --enable-ft --enable-fc=no` because of the runtime link error from `gtk4-widget-factory` demo app.
+I neede to make a change in the file `cairo/src/Makefile.in`. Inside the section `am__objects_26` I replaced the `$(am__objects_24)` mention by `cairo-pdf-operators.lo cairo-pdf-shading.lo`. The reason is because `am__objects_24` contains also the `cairo-tag-attributes.lo` which was causing the problem and it is not needed by `am__objects_26`.
 
 ## How to compile GTK
 
