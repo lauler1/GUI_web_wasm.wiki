@@ -257,6 +257,9 @@ Date:   Fri Nov 11 10:29:00 2022 +0000
 To compile:
 
 ```bash
+export CFLAGS="-I/opt/cairo/include/  -I/opt/glib/include/glib-2.0/" && export LDFLAGS="-L/opt/cairo/lib/ -L/opt/glib/libx86_64-linux-gnu/"
+meson setup --prefix /opt/gtk  builddir
+
 meson setup --prefix /opt/gtk --libdir "/opt/cairo/lib/:/opt/glib/libx86_64-linux-gnu/" --includedir "/opt/cairo/include/:/opt/glib/include/glib-2.0/" builddir
 cd builddir
 ninja
@@ -266,7 +269,7 @@ sudo ninja install
 To use the Cairo and GLib versions compiled in the section before, set `LD_LIBRARY_PATH`:
 
 ```bash
-D_LIBRARY_PATH=/opt/cairo/lib:/opt/glib/lib:$LD_LIBRARY_PATH
+LD_LIBRARY_PATH=/opt/cairo/lib:/opt/glib/lib:$LD_LIBRARY_PATH
 export LD_LIBRARY_PATH
 ```
 
