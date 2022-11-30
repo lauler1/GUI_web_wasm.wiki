@@ -1,6 +1,6 @@
-Welcome to the GTK_web_wasm wiki!
+Welcome to the GUI_web_wasm wiki!
 
-# GTK_web_wasm
+# GUI_web_wasm
 
 This project is intended to study the viability of creating a minimal port of GTK to run inside WASM environment (Browser, or such as may be Wasmtime or Wasmer).
 
