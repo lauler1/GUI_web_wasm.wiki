@@ -55,4 +55,10 @@ I think the Browser approach seems to be an easier starting point.
  - [native-canvas](https://github.com/mcchatman8009/native-canvas)
  - [wasm-canvas](https://github.com/alextyner/wasm-canvas) <-- Not outside browser
 
+# Using display server protocol
+
+ - [Wayland wikipedia](https://en.wikipedia.org/wiki/Wayland_(protocol));
+ - [X11 wikipedia](https://en.wikipedia.org/wiki/X_Window_System);
+
+
 
