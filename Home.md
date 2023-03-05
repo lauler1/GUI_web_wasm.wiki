@@ -48,3 +48,11 @@ I think the Browser approach seems to be an easier starting point.
 
  - [First Steps](First-Steps)
 
+# Canvas outside Browser
+
+ - [node-canvas](https://github.com/Automattic/node-canvas)
+ - [node-canvas](https://github.com/Haeri/elementalDraw)
+ - [native-canvas](https://github.com/mcchatman8009/native-canvas)
+ - [wasm-canvas](https://github.com/alextyner/wasm-canvas) <-- Not outside browser
+
+
